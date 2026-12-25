@@ -1,3 +1,84 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Ultimate Image Captioner Pro: Qwen3-VL and JoyCaption Batch Captions
+
+**Turn any picture into a plain caption or an Ideogram 4 JSON prompt with editable boxes, on your own GPU, one image or a whole training folder at a time.**
+
+<a href="https://www.patreon.com/posts/162527725"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Ultimate Image Captioner Pro: Qwen3 VL &amp; JoyCaption JSON Captioning"></a>
+<a href="https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=TW3MRdd0MV4"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **Made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://www.patreon.com/posts/162527725)**
+>
+> Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
+Ultimate Image Captioner Pro looks at your images and writes the text for them. Use it to caption a LoRA training set, or to turn a reference picture into a structured JSON prompt that Ideogram 4 can follow object by object.
+
+The app runs the Qwen3-VL and Joy Caption vision models locally. The installer from Patreon downloads the default model, and the other models arrive by themselves the first time you choose them.
+
+## What you get
+
+- Qwen3-VL from 2B to 30B, Qwen3.6 27B and four Joy Caption models in one app
+- JSON captions with a field for the text that must appear in the image
+- Boxes you can drag and resize; the JSON changes with them
+- JSON Prompt Builder to start from an empty canvas or an old result
+- Batch folders with prefix, suffix and word replacement, spread over several GPUs
+- VRAM presets chosen for your card, with INT8 and INT4 loading
+- Torch Compile made the Qwen models 84% faster in our tests
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=TW3MRdd0MV4"><img src="https://img.youtube.com/vi/TW3MRdd0MV4/maxresdefault.jpg" width="100%" alt="Ideogram 4 JSON Prompts Made Easy: Recreate Any Image Locally in SwarmUI and ComfyUI"></a><br><a href="https://www.youtube.com/watch?v=TW3MRdd0MV4"><b>Ideogram 4 JSON Prompts Made Easy: Recreate Any Image Locally in SwarmUI and ComfyUI</b></a><br><a href="https://furkangozukara.com/videos/run-ideogram-4-on-your-own-pc-recreate-any-image-with-perfect-json/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/): Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training.
+- [Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption](https://furkangozukara.com/guides/image-captioning-for-lora-training/): When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- [Ideogram 4.6 Dev: Local Setup, VRAM by GPU and Tested Speeds](https://furkangozukara.com/guides/ideogram-4-6-dev-local-setup-vram-speeds/): Run Ideogram 4.6 Dev locally: the right ComfyUI template, SwarmUI steps, what fits 8, 16 and 24 GB GPUs, and RTX 5090 timings with exact settings.
+- [Captioning, Dataset and Image Processing Tools](https://furkangozukara.com/topics/dataset-tools/): Prepare training data and process images: JoyCaption and Qwen VL captioners, caption editor, batch cropping and resizing, similarity sorting, duplicate finder and class image datasets.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ideogram 4 JSON Prompting Tutorial With Ultimate Image Captioner Pro](https://www.patreon.com/posts/164252629)**: Ideogram 4 runs locally in SwarmUI and ComfyUI with Turbo, Balanced and Highest Quality presets; the masterclass teaches accurate JSON prompts. ([guide](https://furkangozukara.com/apps/ideogram-4-json-prompting-tutorial-with-ultimate-image-captioner-pro/))
+- **[SECourses Video Captioner Pro: 1-Click Video, Image & Audio Captions](https://www.patreon.com/posts/168757767)**: SECourses Video Captioner Pro captions video, images and sound, transcribes speech with Whisper and builds training datasets using 21 checkpoint variants. ([guide](https://furkangozukara.com/apps/secourses-video-captioner-pro-1-click-video-image-audio-captions/))
+- **[Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking](https://www.patreon.com/posts/120352012)**: Ultimate Image Processing Premium turns raw photo folders into training-ready datasets with nine tools, from SAM 3.1 cropping to duplicate removal. ([guide](https://furkangozukara.com/apps/ultimate-image-processing-app-1-click-batch-cropping-sam-3-1-masking/))
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+
+## ❓ Questions and answers
+
+**Where do I get the Ultimate Image Captioner Pro installer?**
+
+From the [Ultimate Image Captioner Pro post on Patreon](https://www.patreon.com/posts/162527725). It has 1-click files for Windows and scripts for RunPod, SimplePod, Massed Compute and Linux.
+
+**How do I make a JSON prompt for Ideogram 4 from an image?**
+
+Load the image in the Qwen tab, choose an Ideogram preset and generate. Correct the boxes or the text, then copy the JSON into SwarmUI or ComfyUI. The [tutorial](https://www.youtube.com/watch?v=TW3MRdd0MV4) shows every step.
+
+**Qwen3-VL or JoyCaption for LoRA captions?**
+
+The app has both, so you can test them on your own images. Our [captioning guide](https://furkangozukara.com/guides/image-captioning-for-lora-training/) compares them on the same pictures.
+
+**Can I caption a whole folder?**
+
+Yes. Batch mode writes one caption per image, and the console shows the progress and the speed.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Made for SECourses Premium Members : https://www.patreon.com/posts/162527725
 ## Download Link : https://www.patreon.com/posts/162527725
 
